@@ -488,8 +488,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/habt.JPEG",
-      "صور/habt2.JPEG"
+      "صور/68f6e11536632.webp"
     ],
     options: [
       { weight: "ربع كيلو", price: 70 },
