@@ -509,8 +509,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/krfa.JPEG",
-      "صور/krfa2.JPEG"
+      "صور/68f233da94ec7.webp"
     ],
     options: [
       { weight: "ربع كيلو", price: 100 },
@@ -531,8 +530,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/carcdeh.JPEG",
-      "صور/carcdeh2.JPEG"
+      "صور/c0250951cc0d4d7d87031bec3483469c.webp"
     ],
     options: [
       { weight: "ربع كيلو", price: 100 },
@@ -553,8 +551,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/nena.JPEG",
-      "صور/nena2.JPEG"
+      "صور/47e422ce32704db9b281cefb64e5c968.webp"
     ],
     options: [
       { weight: "ربع كيلو", price: 65 },
@@ -575,7 +572,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/MOL.JPEG"
+      "صور/images.jpg"
     ],
     options: [
       { weight: "ربع كيلو", price: 60 },
@@ -617,7 +614,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/شاي الغزالين الليبي .JPEG"
+      "صور/شاي الغزالين الليبي .jpeg"
     ],
     options: [
       { weight: "ربع كيلو", price: 150 }
