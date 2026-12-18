@@ -498,7 +498,7 @@ const productsData = [
   },
   {
     id: 27,
-    name: "قرفة",
+    name: "قرفة سيجار",
     category: "Herbs",
     categoryLabel: "الاعشاب",
     desc: "أضف لمسة من الفخامة والنكهة الأصيلة إلى مطبخك ومشروباتك مع أعواد القرفة السيلانية الفاخرة.",
@@ -509,7 +509,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/68f233da94ec7.webp"
+      "صور/krfa.jpeg"
     ],
     options: [
       { weight: "ربع كيلو", price: 100 },
