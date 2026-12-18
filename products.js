@@ -713,8 +713,8 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/tona900.jpg",
-      "صور/tona400.webp",
+ 
+      "صور/tona400.webp"
     ],
     options: [
       { weight: "400 جرام", price: 240 },
