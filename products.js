@@ -688,7 +688,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/cofee.JPEG",
+      "صور/cofee.jpeg",
     ],
     options: [
       { weight: "250جرام", price: 260 }
@@ -713,7 +713,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/tona900.JPG",
+      "صور/tona900.jpg",
       "صور/tona400.webp",
     ],
     options: [
