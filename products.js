@@ -551,7 +551,7 @@ const productsData = [
       </ul>
     `,
     images: [
-      "صور/47e422ce32704db9b281cefb64e5c968.webp"
+      "صور/nena.webp"
     ],
     options: [
       { weight: "ربع كيلو", price: 65 },
